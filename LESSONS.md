@@ -20,6 +20,10 @@ Format: **What went wrong** → what fixed it. *(Source: problem)*
 ## Too slow (time limits)
 - **Recursion was correct but hit Time Limit Exceeded** → it repeated the same work. Keep only the values you still need and use a loop. *(LeetCode: [0070 Climbing Stairs](leetcode/0070-climbing-stairs/))*
 
+## Complexity
+- **Thought a one-line list build was O(1)** → `[x] * n` and `nums * 2` must write every item, so they cost O(n) time and O(n) space. Count the work Python does, not the lines of code. *(LeetCode: [1929 Concatenation of Array](leetcode/1929-concatenation-of-array/))*
+- **O(4n) or O(n)?** → drop constants: Big-O is about how the cost grows. Double `n` and `4n` doubles too, so it's O(n). *(LeetCode: [1929 Concatenation of Array](leetcode/1929-concatenation-of-array/))*
+
 ## Base cases & edge cases
 - **Base case `n == 0`**: there is 1 way to be at step 0 (take no steps), not 0 ways. *(LeetCode: [0070 Climbing Stairs](leetcode/0070-climbing-stairs/))*
 - **Used `node.val == 0` to mean "no node"** → `0` is a real value. An empty spot is `node is None`. *(LeetCode: [0094 Binary Tree Inorder Traversal](leetcode/0094-binary-tree-inorder-traversal/))*
