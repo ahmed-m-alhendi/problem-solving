@@ -3,13 +3,13 @@
 My Python practice for problem solving: LeetCode, Codeforces, HackerRank, CSES, Advent of Code and more.
 Every stuck point goes into [LESSONS.md](LESSONS.md).
 
-## Progress: 18 solved
+## Progress: 19 solved
 
 | Topic | Solved |
 | --- | --- |
 | String | 6 |
 | Math | 4 |
-| Array | 4 |
+| Array | 5 |
 | Tree | 4 |
 | Recursion | 4 |
 | DFS | 4 |
@@ -19,6 +19,7 @@ Every stuck point goes into [LESSONS.md](LESSONS.md).
 | Stack | 1 |
 | Linked List | 1 |
 | Dynamic Programming | 1 |
+| Simulation | 1 |
 
 ## LeetCode
 
@@ -42,6 +43,7 @@ Every stuck point goes into [LESSONS.md](LESSONS.md).
 | [100](leetcode/0100-same-tree/) | Same Tree | Easy | Tree, Recursion, DFS | 2026-10-08 |
 | [101](leetcode/0101-symmetric-tree/) | Symmetric Tree | Easy | Tree, Recursion, DFS | 2026-10-08 |
 | [104](leetcode/0104-maximum-depth-of-binary-tree/) | Maximum Depth of Binary Tree | Easy | Tree, Recursion, DFS | 2026-11-04 |
+| [1929](leetcode/1929-concatenation-of-array/) | Concatenation of Array | Easy | Array, Simulation | 2026-12-18 |
 
 ## How to run the tests
 
