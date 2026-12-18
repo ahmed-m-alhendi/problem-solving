@@ -23,6 +23,8 @@ Format: **What went wrong** → what fixed it. *(Source: problem)*
 ## Complexity
 - **Thought a one-line list build was O(1)** → `[x] * n` and `nums * 2` must write every item, so they cost O(n) time and O(n) space. Count the work Python does, not the lines of code. *(LeetCode: [1929 Concatenation of Array](leetcode/1929-concatenation-of-array/))*
 - **O(4n) or O(n)?** → drop constants: Big-O is about how the cost grows. Double `n` and `4n` doubles too, so it's O(n). *(LeetCode: [1929 Concatenation of Array](leetcode/1929-concatenation-of-array/))*
+- **Said "O(n)" when the problem has two sizes** → name every size first (`m` rows, `n` columns). A loop over `m` rows with `sum(row)` inside is nested work, so it's O(m·n), not O(n). Built-ins like `sum`, `max` and `in` hide a loop. *(LeetCode: [1672 Richest Customer Wealth](leetcode/1672-richest-customer-wealth/))*
+- **Stored every value just to take the max** → keep one "best so far" variable and update it: O(1) space instead of O(m). *(LeetCode: [1672 Richest Customer Wealth](leetcode/1672-richest-customer-wealth/))*
 
 ## Base cases & edge cases
 - **Base case `n == 0`**: there is 1 way to be at step 0 (take no steps), not 0 ways. *(LeetCode: [0070 Climbing Stairs](leetcode/0070-climbing-stairs/))*
@@ -47,6 +49,7 @@ Format: **What went wrong** → what fixed it. *(Source: problem)*
 - **Getting digits without a string** → `x % 10` is the last digit, `x //= 10` removes it. *(LeetCode: [0009 Palindrome Number](leetcode/0009-palindrome-number/))*
 - **Built the answer by hand** → a slice like `min_string[:i]` can return it directly. *(LeetCode: [0014 Longest Common Prefix](leetcode/0014-longest-common-prefix/))*
 - **`if cond: return True / return False`** → `return cond` does the same thing. *(LeetCode: [0100 Same Tree](leetcode/0100-same-tree/))*
+- **Called `sum(row)` twice in one `if`** → save it once in a variable (`wealth = sum(row)`), then compare and assign. *(LeetCode: [1672 Richest Customer Wealth](leetcode/1672-richest-customer-wealth/))*
 
 ## Reading input / output
 - *(nothing yet: lessons from Codeforces/HackerRank-style problems go here)*
