@@ -3,11 +3,11 @@
 My Python practice for problem solving: LeetCode, Codeforces, HackerRank, CSES, Advent of Code and more.
 Every stuck point goes into [LESSONS.md](LESSONS.md).
 
-## Progress: 27 solved
+## Progress: 28 solved
 
 | Topic | Solved |
 | --- | --- |
-| String | 9 |
+| String | 10 |
 | Math | 7 |
 | Array | 9 |
 | Tree | 4 |
@@ -15,7 +15,7 @@ Every stuck point goes into [LESSONS.md](LESSONS.md).
 | DFS | 4 |
 | Two Pointers | 2 |
 | Binary Search | 2 |
-| Hash Map | 3 |
+| Hash Map | 4 |
 | Hash Set | 1 |
 | Stack | 1 |
 | Linked List | 1 |
@@ -48,6 +48,7 @@ Every stuck point goes into [LESSONS.md](LESSONS.md).
 | [104](leetcode/0104-maximum-depth-of-binary-tree/) | Maximum Depth of Binary Tree | Easy | Tree, Recursion, DFS | 2026-11-04 |
 | [217](leetcode/0217-contains-duplicate/) | Contains Duplicate | Easy | Array, Hash Set | 2026-12-25 |
 | [242](leetcode/0242-valid-anagram/) | Valid Anagram | Easy | String, Hash Map | 2026-12-25 |
+| [383](leetcode/0383-ransom-note/) | Ransom Note | Easy | String, Hash Map | 2026-12-30 |
 | [412](leetcode/0412-fizz-buzz/) | Fizz Buzz | Easy | Math, String, Simulation | 2026-12-25 |
 | [1108](leetcode/1108-defanging-an-ip-address/) | Defanging an IP Address | Easy | String | 2026-12-25 |
 | [1295](leetcode/1295-find-numbers-with-even-number-of-digits/) | Find Numbers with Even Number of Digits | Easy | Array, Math | 2026-12-25 |
