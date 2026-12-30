@@ -3,29 +3,31 @@
 My Python practice for problem solving: LeetCode, Codeforces, HackerRank, CSES, Advent of Code and more.
 Every stuck point goes into [LESSONS.md](LESSONS.md).
 
-## Progress: 20 solved
+## Progress: 27 solved
 
 | Topic | Solved |
 | --- | --- |
-| String | 6 |
-| Math | 4 |
-| Array | 6 |
+| String | 9 |
+| Math | 7 |
+| Array | 9 |
 | Tree | 4 |
 | Recursion | 4 |
 | DFS | 4 |
 | Two Pointers | 2 |
 | Binary Search | 2 |
-| Hash Map | 1 |
+| Hash Map | 3 |
+| Hash Set | 1 |
 | Stack | 1 |
 | Linked List | 1 |
 | Dynamic Programming | 1 |
-| Simulation | 1 |
+| Simulation | 2 |
 | Matrix | 1 |
 
 ## LeetCode
 
 | # | Problem | Difficulty | Topics | Solved |
 | --- | --- | --- | --- | --- |
+| [1](leetcode/0001-two-sum/) | Two Sum | Easy | Array, Hash Map | 2026-12-25 |
 | [9](leetcode/0009-palindrome-number/) | Palindrome Number | Easy | Math | 2026-09-20 |
 | [13](leetcode/0013-roman-to-integer/) | Roman to Integer | Easy | Hash Map, String | 2026-09-20 |
 | [14](leetcode/0014-longest-common-prefix/) | Longest Common Prefix | Easy | String | 2026-09-20 |
@@ -44,8 +46,19 @@ Every stuck point goes into [LESSONS.md](LESSONS.md).
 | [100](leetcode/0100-same-tree/) | Same Tree | Easy | Tree, Recursion, DFS | 2026-10-08 |
 | [101](leetcode/0101-symmetric-tree/) | Symmetric Tree | Easy | Tree, Recursion, DFS | 2026-10-08 |
 | [104](leetcode/0104-maximum-depth-of-binary-tree/) | Maximum Depth of Binary Tree | Easy | Tree, Recursion, DFS | 2026-11-04 |
+| [217](leetcode/0217-contains-duplicate/) | Contains Duplicate | Easy | Array, Hash Set | 2026-12-25 |
+| [242](leetcode/0242-valid-anagram/) | Valid Anagram | Easy | String, Hash Map | 2026-12-25 |
+| [412](leetcode/0412-fizz-buzz/) | Fizz Buzz | Easy | Math, String, Simulation | 2026-12-25 |
+| [1108](leetcode/1108-defanging-an-ip-address/) | Defanging an IP Address | Easy | String | 2026-12-25 |
+| [1295](leetcode/1295-find-numbers-with-even-number-of-digits/) | Find Numbers with Even Number of Digits | Easy | Array, Math | 2026-12-25 |
 | [1672](leetcode/1672-richest-customer-wealth/) | Richest Customer Wealth | Easy | Array, Matrix | 2026-12-18 |
 | [1929](leetcode/1929-concatenation-of-array/) | Concatenation of Array | Easy | Array, Simulation | 2026-12-18 |
+
+## Codeforces
+
+| # | Problem | Rating | Topics | Solved |
+| --- | --- | --- | --- | --- |
+| [4A](codeforces/4A-watermelon/) | Watermelon | 800 | Math | 2026-12-25 |
 
 ## How to run the tests
 
