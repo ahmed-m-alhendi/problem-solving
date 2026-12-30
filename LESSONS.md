@@ -16,6 +16,7 @@ Format: **What went wrong** → what fixed it. *(Source: problem)*
 - **Used a traversal list to compare trees** → a list of values loses the structure. Compare corresponding nodes of both trees at the same time. *(LeetCode: [0100 Same Tree](leetcode/0100-same-tree/), [0101 Symmetric Tree](leetcode/0101-symmetric-tree/))*
 - **Reached for a familiar tool before defining the property** → write down what the word means first ("symmetric" = left and right are mirrors), then turn the definition into code. *(LeetCode: [0101 Symmetric Tree](leetcode/0101-symmetric-tree/))*
 - **Function only takes one node but I need to compare two** → write a helper that takes two arguments, like `mirror(left, right)`. *(LeetCode: [0101 Symmetric Tree](leetcode/0101-symmetric-tree/))*
+- **✅ Rejected an idea before coding it** → I wanted to sort both strings and slice the magazine, but I tested it in my head: `"aac"` gives `"aa"`, not `"ac"`. Look for a small input that breaks the idea before writing code. *(LeetCode: [0383 Ransom Note](leetcode/0383-ransom-note/))*
 
 ## Too slow (time limits)
 - **Recursion was correct but hit Time Limit Exceeded** → it repeated the same work. Keep only the values you still need and use a loop. *(LeetCode: [0070 Climbing Stairs](leetcode/0070-climbing-stairs/))*
@@ -23,11 +24,12 @@ Format: **What went wrong** → what fixed it. *(Source: problem)*
 ## Complexity
 - **Thought a one-line list build was O(1)** → `[x] * n` and `nums * 2` must write every item, so they cost O(n) time and O(n) space. Count the work Python does, not the lines of code. *(LeetCode: [1929 Concatenation of Array](leetcode/1929-concatenation-of-array/))*
 - **O(4n) or O(n)?** → drop constants: Big-O is about how the cost grows. Double `n` and `4n` doubles too, so it's O(n). *(LeetCode: [1929 Concatenation of Array](leetcode/1929-concatenation-of-array/))*
-- **Said "O(n)" when the problem has two sizes** → name every size first (`m` rows, `n` columns). A loop over `m` rows with `sum(row)` inside is nested work, so it's O(m·n), not O(n). Built-ins like `sum`, `max` and `in` hide a loop. *(LeetCode: [1672 Richest Customer Wealth](leetcode/1672-richest-customer-wealth/))*
+- **Said "O(n)" when the problem has two sizes** → name every size first (`m` rows, `n` columns). A loop over `m` rows with `sum(row)` inside is nested work, so it's O(m·n), not O(n). Built-ins like `sum`, `max` and `in` hide a loop. I did it again with two strings: loops one after the other add, so it's O(m + n). *(LeetCode: [1672 Richest Customer Wealth](leetcode/1672-richest-customer-wealth/), [0383 Ransom Note](leetcode/0383-ransom-note/))*
 - **Stored every value just to take the max** → keep one "best so far" variable and update it: O(1) space instead of O(m). *(LeetCode: [1672 Richest Customer Wealth](leetcode/1672-richest-customer-wealth/))*
 - **Thought searching in a set is O(n)** → a set jumps to the value using its hash, so `x in my_set` is O(1) on average. Only `x in my_list` checks items one by one. *(LeetCode: [0217 Contains Duplicate](leetcode/0217-contains-duplicate/))*
 - **Said "O(1) space because we don't store anything"** → O(1) means the memory doesn't grow with the input. A few variables like `i` and `j` are fine. *(LeetCode: [0001 Two Sum](leetcode/0001-two-sum/))*
 - **Gave the time but forgot the space, and missed the loop inside `str(num)`** → always give both. A hidden loop can be dropped only when the limits keep it small (here at most 6 digits). *(LeetCode: [1295 Find Numbers with Even Number of Digits](leetcode/1295-find-numbers-with-even-number-of-digits/))*
+- **Said a letter count takes O(length of the text)** → the dictionary stores *different* letters, so it has at most 26 keys for lowercase English: O(1) space. *(LeetCode: [0383 Ransom Note](leetcode/0383-ransom-note/))*
 
 ## Base cases & edge cases
 - **Base case `n == 0`**: there is 1 way to be at step 0 (take no steps), not 0 ways. *(LeetCode: [0070 Climbing Stairs](leetcode/0070-climbing-stairs/))*
